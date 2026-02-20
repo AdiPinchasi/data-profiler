@@ -1,0 +1,16 @@
+pandas>=1.5.0
+matplotlib>=3.5.0
+scipy>=1.9.0
+numpy>=1.23.0
+
+# Optional — needed for Parquet and Feather/Arrow support
+pyarrow>=10.0.0
+
+# Optional — alternative parquet engine
+# fastparquet>=0.8.0
+
+# Optional — needed for HDF5 support
+h5py>=3.7.0
+
+# Optional — needed for Excel support
+openpyxl>=3.0.10
