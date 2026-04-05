@@ -1,5 +1,6 @@
 # 🔬 Data Profiler — ML Column Explorer
 
+Made by  LLM model.
 A desktop GUI application for exploring and profiling tabular datasets.  
 Load any common data format and instantly visualize every column with statistics, distributions, and charts — all in a clean dark-themed interface.
 
